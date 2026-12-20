@@ -23,13 +23,13 @@ The application follows the supplied assessment design references and focuses on
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_URL
+git clone https://github.com/Krayush-31/AmazonCloneAssessment
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd leegality-product-listing
+cd LegalityAssesmentWeb
 ```
 
 Install dependencies:
@@ -469,31 +469,15 @@ The live application and source code are available through the links provided at
 
 For production-sized product catalogues, move filtering, searching and pagination to the backend to reduce network payloads and client-side processing.
 
-### 2. API Caching and Background Revalidation
-
-Introduce a data-fetching library such as TanStack Query to support:
-
-- Response caching.
-- Request deduplication.
-- Background revalidation.
-- Configurable stale times.
-- Improved data synchronization.
-
-### 3. Runtime API Response Validation
-
-Introduce a schema validation library such as Zod to validate external API responses at runtime.
-
-This would complement TypeScript's compile-time type safety and improve resilience against unexpected API response structures.
-
-### 4. Enhanced Error Handling
+### 2. Enhanced Error Handling
 
 Introduce configurable request timeouts, more granular error messages and appropriate automatic retry strategies for transient network failures.
 
-### 5. End-to-End Testing
+### 3. End-to-End Testing
 
 Expand automated testing using Playwright or Cypress to validate complete user journeys across different browsers and screen sizes.
 
-### 6. Continuous Integration
+### 4. Continuous Integration
 
 Configure GitHub Actions to automatically execute:
 
@@ -502,11 +486,11 @@ Configure GitHub Actions to automatically execute:
 - Automated tests.
 - Production builds.
 
-### 7. Accessibility Improvements
+### 5. Accessibility Improvements
 
 Perform detailed accessibility audits using automated tools and screen readers to further improve WCAG compliance.
 
-### 8. Additional Performance Improvements
+### 6. Additional Performance Improvements
 
 - Further optimize product image loading.
 - Introduce route-based code splitting where beneficial.
@@ -514,7 +498,7 @@ Perform detailed accessibility audits using automated tools and screen readers t
 - Preserve scroll position when returning from product details.
 - Perform Lighthouse performance and accessibility audits.
 
-### 9. Additional Catalogue Features
+### 7. Additional Catalogue Features
 
 If the application scope is extended, introduce:
 
