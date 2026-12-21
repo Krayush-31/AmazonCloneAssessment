@@ -6,8 +6,8 @@ The application follows the supplied assessment design references and focuses on
 
 ## Live Demo and Repository
 
-- **Live Demo: https://amazon-clone-assessment.vercel.app/
-- **GitHub Repository: https://github.com/Krayush-31/AmazonCloneAssessment
+- **Live Demo:** https://amazon-clone-assessment.vercel.app/
+- **GitHub Repository:** https://github.com/Krayush-31/AmazonCloneAssessment
 
 ## Getting Started
 
@@ -29,7 +29,7 @@ git clone https://github.com/Krayush-31/AmazonCloneAssessment
 Navigate to the project directory:
 
 ```bash
-cd LegalityAssesmentWeb
+cd AmazonCloneAssessment
 ```
 
 Install dependencies:
@@ -48,7 +48,7 @@ Open http://localhost:5173 or the URL displayed by Vite.
 
 The public DummyJSON API is used by default. No API key or backend setup is required.
 
-Optionally, copy `.env.example` to `.env` and configure the API base URL:
+Optionally, create a `.env` file in the project root to configure the API base URL:
 
 ```env
 VITE_API_BASE_URL=https://dummyjson.com
@@ -168,7 +168,7 @@ API requests are centralized within the service layer to maintain separation bet
 ## Project Structure
 
 ```text
-leegality-product-listing/
+AmazonCloneAssessment/
 ├── public/
 ├── src/
 │   ├── components/
@@ -199,7 +199,7 @@ leegality-product-listing/
 │   ├── App.tsx
 │   ├── main.tsx
 │   └── styles.css
-├── .env.example
+├── .env
 ├── .gitignore
 ├── eslint.config.js
 ├── index.html
